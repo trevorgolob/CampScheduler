@@ -1,0 +1,6 @@
+shift_id,shift_name,required,assigned_count,assigned_staph,kids_group
+POOL_AM,Pool Morning,3,2,Alex Johnson|Sam Rivera,Juniors
+POOL_PM,Pool Afternoon,3,2,Alex Johnson|Sam Rivera,Seniors
+ROPES_1,Ropes Course Block 1,2,2,Jamie Lee|Jordan Chen,Juniors
+ARCH_1,Archery Block 1,2,1,Taylor Kim,Seniors
+NIGHT,Night Watch,4,3,Jordan Chen|Alex Johnson|Sam Rivera,All

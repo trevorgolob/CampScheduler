@@ -1,0 +1,10 @@
+shift_id,shift_name,day,start_time,end_time,num_employees,gender_balance,min_returners,certifications_required,kids_group
+LIFEGAURD_MON_AM,Pool Morning,Monday,09:00,11:00,2,true,1,Lifeguard Certified,Group 1
+LIFEGAURD_MON_PM,Pool Afternoon,Monday,14:00,16:00,2,true,1,Lifeguard Certified,Group 2
+FOUNTAIN_MON,Fountain Activity,Monday,09:00,11:00,2,false,1,Fountain Certified,Group 2
+FOUNTAIN_TUE,Fountain Activity,Tuesday,09:00,11:00,2,false,0,Fountain Certified,Group 1
+KG1_MON,Kids Group 1 Session,Monday,11:00,12:30,2,true,1,Kids Group 1,Group 1
+KG2_MON,Kids Group 2 Session,Monday,11:00,12:30,2,true,0,Kids Group 2,Group 2
+KG1_TUE,Kids Group 1 Session,Tuesday,11:00,12:30,2,false,1,Kids Group 1,Group 1
+LIFEGAURD_TUE_AM,Pool Morning,Tuesday,09:00,11:00,2,true,1,Lifeguard Certified,Group 1
+NIGHT_FRI,Night Watch,Friday,21:00,23:00,3,true,2,,All

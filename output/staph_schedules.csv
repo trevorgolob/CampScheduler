@@ -1,0 +1,6 @@
+name,sex,returner,num_shifts,assigned_shifts
+Alex Johnson,M,True,3,POOL_AM|POOL_PM|NIGHT
+Jamie Lee,F,True,1,ROPES_1
+Sam Rivera,M,False,3,POOL_AM|POOL_PM|NIGHT
+Taylor Kim,F,True,1,ARCH_1
+Jordan Chen,M,False,2,NIGHT|ROPES_1

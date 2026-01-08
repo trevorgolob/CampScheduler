@@ -1,0 +1,6 @@
+name,certifications,returner,year,sex,special_shifts_assigned,special_shifts_unassigned,aversions,off_day,dinner_head
+Alex Johnson,Lifeguard Certified|Fountain Certified|Kids Group 1,true,3,M,,,Jamie Lee,Tuesday,Monday
+Jamie Lee,Fountain Certified|Kids Group 1|Kids Group 2,true,2,F,,,Alex Johnson,Wednesday,Tuesday
+Sam Rivera,Lifeguard Certified|Kids Group 2,false,1,M,,,Thursday,Wednesday
+Taylor Kim,Fountain Certified|Kids Group 1,true,4,F,,,,Monday,Thursday
+Jordan Chen,Lifeguard Certified|Fountain Certified|Kids Group 2,false,2,M,,,Taylor Kim,Friday,Friday
